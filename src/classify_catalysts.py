@@ -6,12 +6,20 @@ import numpy as np
 import pandas as pd
 
 
+# --------------------------------------------------
+# PROJECT PATHS
+# --------------------------------------------------
+
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_ROOT / "data"
 
 NEWS_FILE = DATA_DIR / "candidate_news.csv"
 OUTPUT_FILE = DATA_DIR / "catalyst_signals.csv"
 
+
+# --------------------------------------------------
+# CATALYST RULES
+# --------------------------------------------------
 
 CATALYST_RULES = {
 
@@ -183,7 +191,14 @@ CATALYST_RULES = {
 }
 
 
+# --------------------------------------------------
+# TEXT NORMALIZATION
+# --------------------------------------------------
+
 def normalize_text(text):
+    """
+    Convert headline to lowercase normalized text.
+    """
 
     if pd.isna(text):
         return ""
@@ -199,7 +214,14 @@ def normalize_text(text):
     return text.strip()
 
 
+# --------------------------------------------------
+# CLASSIFY ONE HEADLINE
+# --------------------------------------------------
+
 def classify_headline(headline):
+    """
+    Classify one news headline using catalyst rules.
+    """
 
     normalized = normalize_text(
         headline
@@ -207,16 +229,13 @@ def classify_headline(headline):
 
     matches = []
 
-    for catalyst_type, config in (
-        CATALYST_RULES.items()
-    ):
+    for catalyst_type, config in CATALYST_RULES.items():
 
         matched_keywords = [
 
             keyword
 
-            for keyword
-            in config["keywords"]
+            for keyword in config["keywords"]
 
             if keyword in normalized
 
@@ -224,62 +243,49 @@ def classify_headline(headline):
 
         if matched_keywords:
 
-            matches.append({
-
-                "catalyst_type": catalyst_type,
-
-                "catalyst_score": (
-                    config["score"]
-                ),
-
-                "matched_keywords": (
-                    " | ".join(
+            matches.append(
+                {
+                    "catalyst_type": catalyst_type,
+                    "catalyst_score": config["score"],
+                    "matched_keywords": " | ".join(
                         matched_keywords
-                    )
-                ),
-
-            })
+                    ),
+                }
+            )
 
     if not matches:
 
         return {
-
             "catalyst_type": "UNCLASSIFIED",
-
             "catalyst_score": 0,
-
             "matched_keywords": "",
-
         }
 
-    # Choose strongest absolute signal
+    # Choose the strongest absolute catalyst signal.
 
     strongest = max(
-
         matches,
-
         key=lambda item: abs(
             item["catalyst_score"]
         )
-
     )
 
     return strongest
 
 
+# --------------------------------------------------
+# MAIN ENGINE
+# --------------------------------------------------
+
 def classify_catalysts():
 
-    print(
-        "Loading candidate news..."
-    )
+    print("Loading candidate news...")
 
     if not NEWS_FILE.exists():
 
         raise FileNotFoundError(
-
-            f"Candidate news file "
-            f"not found: {NEWS_FILE}"
-
+            f"Candidate news file not found: "
+            f"{NEWS_FILE}"
         )
 
     news = pd.read_csv(
@@ -293,250 +299,163 @@ def classify_catalysts():
     if "news_title" not in news.columns:
 
         raise ValueError(
-
-            "Column 'news_title' "
-            "not found."
-
+            "Column 'news_title' not found."
         )
+
+    # --------------------------------------------------
+    # CLASSIFY ALL HEADLINES
+    # --------------------------------------------------
 
     results = (
-
         news["news_title"]
-
-        .apply(
-            classify_headline
-        )
-
-        .apply(
-            pd.Series
-        )
-
+        .apply(classify_headline)
+        .apply(pd.Series)
     )
 
     df = pd.concat(
-
         [
             news,
-            results
+            results,
         ],
-
         axis=1
-
     )
 
     # --------------------------------------------------
-    # COMPANY-LEVEL CATALYST SUMMARY
+    # BUILD COMPANY-LEVEL SUMMARY
     # --------------------------------------------------
 
     valid_news = df[
-
-        df[
-            "catalyst_type"
-        ] != "UNCLASSIFIED"
-
+        df["catalyst_type"]
+        != "UNCLASSIFIED"
     ].copy()
 
     if not valid_news.empty:
 
         company_summary = (
-
             valid_news
-
-            .groupby(
-                "yahoo_ticker"
-            )
-
+            .groupby("yahoo_ticker")
             .agg(
 
                 positive_catalyst_count=(
-
                     "catalyst_score",
-
-                    lambda x: (
-                        x > 0
-                    ).sum()
-
+                    lambda x: (x > 0).sum()
                 ),
 
                 negative_catalyst_count=(
-
                     "catalyst_score",
-
-                    lambda x: (
-                        x < 0
-                    ).sum()
-
+                    lambda x: (x < 0).sum()
                 ),
 
                 net_catalyst_score=(
-
                     "catalyst_score",
-
                     "sum"
-
                 ),
 
                 strongest_positive_catalyst=(
-
                     "catalyst_score",
-
                     "max"
-
                 ),
 
                 strongest_negative_catalyst=(
-
                     "catalyst_score",
-
                     "min"
-
                 ),
 
             )
-
             .reset_index()
-
         )
 
     else:
 
         company_summary = pd.DataFrame(
-
             columns=[
-
                 "yahoo_ticker",
-
                 "positive_catalyst_count",
-
                 "negative_catalyst_count",
-
                 "net_catalyst_score",
-
                 "strongest_positive_catalyst",
-
                 "strongest_negative_catalyst",
-
             ]
-
         )
 
+    # --------------------------------------------------
+    # MERGE SUMMARY BACK TO ARTICLE DATA
+    # --------------------------------------------------
+
     df = df.merge(
-
         company_summary,
-
         on="yahoo_ticker",
-
         how="left"
-
     )
 
     summary_columns = [
-
         "positive_catalyst_count",
-
         "negative_catalyst_count",
-
         "net_catalyst_score",
-
         "strongest_positive_catalyst",
-
         "strongest_negative_catalyst",
-
     ]
 
     for column in summary_columns:
 
         df[column] = (
-
             pd.to_numeric(
                 df[column],
                 errors="coerce"
             )
-
             .fillna(0)
-
         )
 
     # --------------------------------------------------
-    # CATALYST CLASSIFICATION
+    # COMPANY CATALYST STATUS
     # --------------------------------------------------
 
-    df[
-        "company_catalyst_status"
-    ] = np.select(
+    df["company_catalyst_status"] = np.select(
 
         [
-
-            df[
-                "net_catalyst_score"
-            ] >= 25,
-
-            df[
-                "net_catalyst_score"
-            ] >= 10,
-
-            df[
-                "net_catalyst_score"
-            ] <= -20,
-
-            df[
-                "net_catalyst_score"
-            ] < 0,
-
+            df["net_catalyst_score"] >= 25,
+            df["net_catalyst_score"] >= 10,
+            df["net_catalyst_score"] <= -20,
+            df["net_catalyst_score"] < 0,
         ],
 
         [
-
             "Strong Positive Catalysts",
-
             "Positive Catalysts",
-
             "Strong Negative Catalysts",
-
             "Negative Catalysts",
-
         ],
 
         default="Neutral / No Clear Catalyst"
-
     )
 
     # --------------------------------------------------
     # TIMESTAMP
     # --------------------------------------------------
 
-    df[
-        "classified_at_utc"
-    ] = datetime.now(
-        timezone.utc
-    ).isoformat()
-
-    # --------------------------------------------------
-    # SORT
-    # --------------------------------------------------
-
-    df = df.sort_values(
-
-        by=[
-
-            "net_catalyst_score",
-
-            "catalyst_score",
-
-        ],
-
-        ascending=[
-
-            False,
-
-            False,
-
-        ]
-
+    df["classified_at_utc"] = (
+        datetime.now(
+            timezone.utc
+        ).isoformat()
     )
 
     # --------------------------------------------------
-    # SAVE
+    # SORT OUTPUT
+    # --------------------------------------------------
+
+    df = df.sort_values(
+        by=[
+            "net_catalyst_score",
+            "catalyst_score",
+        ],
+        ascending=[
+            False,
+            False,
+        ]
+    )
+
+    # --------------------------------------------------
+    # SAVE OUTPUT
     # --------------------------------------------------
 
     DATA_DIR.mkdir(
@@ -550,45 +469,43 @@ def classify_catalysts():
     )
 
     # --------------------------------------------------
-    # SUMMARY
+    # SUMMARY METRICS
     # --------------------------------------------------
 
     classified_count = (
+        df["catalyst_type"]
+        .ne("UNCLASSIFIED")
+        .sum()
+    )
 
-        df[
-            "catalyst_type"
-        ]
+    if len(df) > 0:
 
-        .ne(
-            "UNCLASSIFIED"
+        classification_rate = (
+            classified_count
+            / len(df)
+            * 100
         )
 
-        .sum()
+    else:
 
-    )
+        classification_rate = 0
+
+    # --------------------------------------------------
+    # PRINT SUMMARY
+    # --------------------------------------------------
 
     print("\n================================")
     print("Catalyst classification complete")
     print("================================")
 
     print(
-
         f"News articles analyzed: "
         f"{len(df)}"
-
     )
 
     print(
-
         f"Articles classified: "
         f"{classified_count}"
-
-    )
-
-        classification_rate = (
-        classified_count / len(df) * 100
-        if len(df) > 0
-        else 0
     )
 
     print(
@@ -597,43 +514,35 @@ def classify_catalysts():
     )
 
     print(
-
         f"Saved to: "
         f"{OUTPUT_FILE}"
-
     )
 
     print("\nCatalyst type distribution:")
 
     print(
-
-        df[
-            "catalyst_type"
-        ]
-
+        df["catalyst_type"]
         .value_counts()
-
         .to_string()
-
     )
+
+    # --------------------------------------------------
+    # TOP COMPANY CATALYST SIGNALS
+    # --------------------------------------------------
 
     print("\nTop company catalyst signals:")
 
     company_display = (
-
         df
-
         .drop_duplicates(
             subset=[
                 "yahoo_ticker"
             ]
         )
-
         .sort_values(
             "net_catalyst_score",
             ascending=False
         )
-
     )
 
     display_columns = [
@@ -643,15 +552,10 @@ def classify_catalysts():
         for column in [
 
             "symbol",
-
             "company_name",
-
             "positive_catalyst_count",
-
             "negative_catalyst_count",
-
             "net_catalyst_score",
-
             "company_catalyst_status",
 
         ]
@@ -661,20 +565,15 @@ def classify_catalysts():
     ]
 
     print(
-
         company_display[
             display_columns
         ]
-
         .head(20)
-
         .to_string(
             index=False
         )
-
     )
 
 
 if __name__ == "__main__":
-
     classify_catalysts()
