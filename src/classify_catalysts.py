@@ -585,17 +585,15 @@ def classify_catalysts():
 
     )
 
+        classification_rate = (
+        classified_count / len(df) * 100
+        if len(df) > 0
+        else 0
+    )
+
     print(
-
         f"Classification rate: "
-        f"{(
-            classified_count
-            / len(df)
-            * 100
-            if len(df) > 0
-            else 0
-        ):.1f}%"
-
+        f"{classification_rate:.1f}%"
     )
 
     print(
