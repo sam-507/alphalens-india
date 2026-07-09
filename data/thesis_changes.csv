@@ -1,0 +1,11 @@
+yahoo_ticker,symbol,company_name,change_type,change_importance,change_summary,previous_rank,current_rank,rank_change,previous_score,current_score,score_change,detected_at_utc
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,1,,,72.94,,2026-07-09T16:11:56.059034+00:00
+SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,2,,,72.54,,2026-07-09T16:11:56.059034+00:00
+BLS.NS,BLS,BLS International Services Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,3,,,71.13,,2026-07-09T16:11:56.059034+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,4,,,69.79,,2026-07-09T16:11:56.059034+00:00
+KARURVYSYA.NS,KARURVYSYA,The Karur Vysya Bank Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,5,,,69.69,,2026-07-09T16:11:56.059034+00:00
+M&M.NS,M&M,Mahindra & Mahindra Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,6,,,69.25,,2026-07-09T16:11:56.059034+00:00
+CANFINHOME.NS,CANFINHOME,Can Fin Homes Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,7,,,69.19,,2026-07-09T16:11:56.059034+00:00
+BANKINDIA.NS,BANKINDIA,Bank of India Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,8,,,68.6,,2026-07-09T16:11:56.059034+00:00
+GODFRYPHLP.NS,GODFRYPHLP,Godfrey Phillips India Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,9,,,63.63,,2026-07-09T16:11:56.059034+00:00
+HEROMOTOCO.NS,HEROMOTOCO,Hero MotoCorp Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,10,,,63.21,,2026-07-09T16:11:56.059034+00:00
