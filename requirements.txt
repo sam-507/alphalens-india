@@ -3,3 +3,4 @@ requests
 yfinance
 python-dotenv
 numpy
+feedparser
