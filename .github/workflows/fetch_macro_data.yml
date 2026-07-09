@@ -1,0 +1,38 @@
+name: Fetch Macro Data
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-macro-data:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch macro data
+        run: python src/fetch_macro_data.py
+
+      - name: Commit generated macro data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/macro_data.csv
+
+          git diff --cached --quiet || git commit -m "Update macro market data"
+
+          git push
