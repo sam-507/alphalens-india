@@ -1,0 +1,38 @@
+name: Calculate Inflection Signals
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  calculate-inflection-signals:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Calculate inflection signals
+        run: python src/calculate_inflection_signals.py
+
+      - name: Commit generated inflection signals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/inflection_signals.csv
+
+          git diff --cached --quiet || git commit -m "Update fundamental inflection signals"
+
+          git push
