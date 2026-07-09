@@ -1,0 +1,172 @@
+name: AlphaLens Master Daily Pipeline
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    # Runs Monday to Friday at 7:00 AM IST
+    # GitHub Actions cron uses UTC.
+    # 7:00 AM IST = 1:30 AM UTC.
+    - cron: "30 1 * * 1-5"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: alphalens-daily-pipeline
+  cancel-in-progress: false
+
+jobs:
+  run-alphalens-pipeline:
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 180
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # ----------------------------------------------
+      # STAGE 1: STOCK UNIVERSE
+      # ----------------------------------------------
+
+      - name: 01 - Fetch Nifty 500 universe
+        run: python src/fetch_universe.py
+
+      # ----------------------------------------------
+      # STAGE 2: MARKET DATA
+      # ----------------------------------------------
+
+      - name: 02 - Fetch market data
+        run: python src/fetch_market_data.py
+
+      - name: 03 - Fetch price history
+        run: python src/fetch_price_history.py
+
+      - name: 04 - Calculate price signals
+        run: python src/calculate_price_signals.py
+
+      # ----------------------------------------------
+      # STAGE 3: FUNDAMENTALS
+      # ----------------------------------------------
+
+      - name: 05 - Fetch fundamentals
+        run: python src/fetch_fundamentals.py
+
+      - name: 06 - Calculate stock scores
+        run: python src/calculate_scores.py
+
+      - name: 07 - Calculate sector scores
+        run: python src/calculate_sector_scores.py
+
+      # ----------------------------------------------
+      # STAGE 4: FUNDAMENTAL INFLECTION
+      # ----------------------------------------------
+
+      - name: 08 - Fetch quarterly fundamentals
+        run: python src/fetch_quarterly_fundamentals.py
+
+      - name: 09 - Calculate inflection signals
+        run: python src/calculate_inflection_signals.py
+
+      # ----------------------------------------------
+      # STAGE 5: RISK ENGINE
+      # ----------------------------------------------
+
+      - name: 10 - Calculate risk signals
+        run: python src/calculate_risk_signals.py
+
+      # ----------------------------------------------
+      # STAGE 6: MACRO INTELLIGENCE
+      # ----------------------------------------------
+
+      - name: 11 - Fetch macro data
+        run: python src/fetch_macro_data.py
+
+      - name: 12 - Build India macro framework
+        run: python src/fetch_india_macro_data.py
+
+      - name: 13 - Calculate sector tailwinds
+        run: python src/calculate_sector_tailwinds.py
+
+      # ----------------------------------------------
+      # STAGE 7: CANDIDATE FUNNEL
+      # ----------------------------------------------
+
+      - name: 14 - Build candidate funnel
+        run: python src/build_candidate_funnel.py
+
+      # ----------------------------------------------
+      # STAGE 8: NEWS AND CATALYSTS
+      # ----------------------------------------------
+
+      - name: 15 - Fetch candidate news
+        run: python src/fetch_candidate_news.py
+
+      - name: 16 - Classify catalysts
+        run: python src/classify_catalysts.py
+
+      # ----------------------------------------------
+      # STAGE 9: AI RESEARCH
+      # ----------------------------------------------
+
+      - name: 17 - Generate AI investment theses
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python src/generate_ai_theses.py
+
+      # ----------------------------------------------
+      # STAGE 10: FINAL RANKING
+      # ----------------------------------------------
+
+      - name: 18 - Calculate final opportunity ranking
+        run: python src/calculate_final_ranking.py
+
+      # ----------------------------------------------
+      # STAGE 11: MEMORY AND CHANGE DETECTION
+      # ----------------------------------------------
+
+      - name: 19 - Detect thesis changes
+        run: python src/detect_thesis_changes.py
+
+      # ----------------------------------------------
+      # STAGE 12: COMMIT ALL GENERATED DATA
+      # ----------------------------------------------
+
+      - name: 20 - Commit all generated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/
+
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "Daily AlphaLens pipeline update"
+
+            git pull --rebase origin main
+
+            git push origin main
+          fi
+
+      # ----------------------------------------------
+      # STAGE 13: EMAIL REPORT
+      # ----------------------------------------------
+
+      - name: 21 - Send daily research email
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python src/send_daily_report.py
