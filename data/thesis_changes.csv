@@ -1,11 +1,19 @@
 yahoo_ticker,symbol,company_name,change_type,change_importance,change_summary,previous_rank,current_rank,rank_change,previous_score,current_score,score_change,detected_at_utc
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,1,,,72.94,,2026-07-09T16:11:56.059034+00:00
-SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,2,,,72.54,,2026-07-09T16:11:56.059034+00:00
-BLS.NS,BLS,BLS International Services Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,3,,,71.13,,2026-07-09T16:11:56.059034+00:00
-MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,4,,,69.79,,2026-07-09T16:11:56.059034+00:00
-KARURVYSYA.NS,KARURVYSYA,The Karur Vysya Bank Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,5,,,69.69,,2026-07-09T16:11:56.059034+00:00
-M&M.NS,M&M,Mahindra & Mahindra Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,6,,,69.25,,2026-07-09T16:11:56.059034+00:00
-CANFINHOME.NS,CANFINHOME,Can Fin Homes Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,7,,,69.19,,2026-07-09T16:11:56.059034+00:00
-BANKINDIA.NS,BANKINDIA,Bank of India Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,8,,,68.6,,2026-07-09T16:11:56.059034+00:00
-GODFRYPHLP.NS,GODFRYPHLP,Godfrey Phillips India Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,9,,,63.63,,2026-07-09T16:11:56.059034+00:00
-HEROMOTOCO.NS,HEROMOTOCO,Hero MotoCorp Limited,BASELINE_CREATED,INFO,Initial thesis baseline created.,,10,,,63.21,,2026-07-09T16:11:56.059034+00:00
+GODFRYPHLP.NS,GODFRYPHLP,Godfrey Phillips India Limited,RANK_CHANGE,HIGH,Rank improved from 9 to 3.,9,3,6,63.63,70.16,6.529999999999994,2026-07-09T17:04:19.741203+00:00
+GODFRYPHLP.NS,GODFRYPHLP,Godfrey Phillips India Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Watchlist' to 'Strong Watchlist'.,9,3,6,63.63,70.16,6.529999999999994,2026-07-09T17:04:19.741203+00:00
+HEROMOTOCO.NS,HEROMOTOCO,Hero MotoCorp Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Watchlist' to 'Strong Watchlist'.,10,8,2,63.21,68.98,5.770000000000003,2026-07-09T17:04:19.741203+00:00
+GODFRYPHLP.NS,GODFRYPHLP,Godfrey Phillips India Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 6.53 points.,9,3,6,63.63,70.16,6.529999999999994,2026-07-09T17:04:19.741203+00:00
+GODFRYPHLP.NS,GODFRYPHLP,Godfrey Phillips India Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 64.00 points.,9,3,6,63.63,70.16,6.529999999999994,2026-07-09T17:04:19.741203+00:00
+HEROMOTOCO.NS,HEROMOTOCO,Hero MotoCorp Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 5.77 points.,10,8,2,63.21,68.98,5.770000000000003,2026-07-09T17:04:19.741203+00:00
+HEROMOTOCO.NS,HEROMOTOCO,Hero MotoCorp Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 58.00 points.,10,8,2,63.21,68.98,5.770000000000003,2026-07-09T17:04:19.741203+00:00
+CANFINHOME.NS,CANFINHOME,Can Fin Homes Limited,RANK_CHANGE,MEDIUM,Rank declined from 7 to 10.,7,10,-3,69.19,68.49,-0.7000000000000028,2026-07-09T17:04:19.741203+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1,1,0,72.94,73.33,0.39000000000000057,2026-07-09T17:04:19.741203+00:00
+SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2,2,0,72.54,72.84,0.29999999999999716,2026-07-09T17:04:19.741203+00:00
+GODFRYPHLP.NS,GODFRYPHLP,Godfrey Phillips India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9,3,6,63.63,70.16,6.529999999999994,2026-07-09T17:04:19.741203+00:00
+BLS.NS,BLS,BLS International Services Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,3,4,-1,71.13,69.99,-1.1400000000000006,2026-07-09T17:04:19.741203+00:00
+KARURVYSYA.NS,KARURVYSYA,The Karur Vysya Bank Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,5,5,0,69.69,69.86,0.1700000000000017,2026-07-09T17:04:19.741203+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,4,6,-2,69.79,69.72,-0.07000000000000739,2026-07-09T17:04:19.741203+00:00
+M&M.NS,M&M,Mahindra & Mahindra Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,6,7,-1,69.25,69.35,0.09999999999999432,2026-07-09T17:04:19.741203+00:00
+HEROMOTOCO.NS,HEROMOTOCO,Hero MotoCorp Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,10,8,2,63.21,68.98,5.770000000000003,2026-07-09T17:04:19.741203+00:00
+BANKINDIA.NS,BANKINDIA,Bank of India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,8,9,-1,68.6,68.54,-0.05999999999998806,2026-07-09T17:04:19.741203+00:00
+CANFINHOME.NS,CANFINHOME,Can Fin Homes Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,7,10,-3,69.19,68.49,-0.7000000000000028,2026-07-09T17:04:19.741203+00:00
