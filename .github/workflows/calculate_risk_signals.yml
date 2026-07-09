@@ -1,0 +1,38 @@
+name: Calculate Risk Signals
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  calculate-risk-signals:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Calculate risk signals
+        run: python src/calculate_risk_signals.py
+
+      - name: Commit generated risk signals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/risk_signals.csv
+
+          git diff --cached --quiet || git commit -m "Update quantitative risk signals"
+
+          git push
