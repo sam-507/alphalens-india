@@ -95,15 +95,10 @@ def parse_list(value):
         if isinstance(parsed, list):
             return parsed
 
-    except (
-        ValueError,
-        SyntaxError,
-    ):
+    except (ValueError, SyntaxError):
         pass
 
-    return [
-        str(value)
-    ]
+    return [str(value)]
 
 
 def build_list_html(items):
@@ -112,9 +107,7 @@ def build_list_html(items):
     """
 
     if not items:
-        return (
-            "<li>No evidence available.</li>"
-        )
+        return "<li>No evidence available.</li>"
 
     return "".join(
         f"<li>{safe_text(item)}</li>"
@@ -126,10 +119,7 @@ def build_list_html(items):
 # BUILD TOP OPPORTUNITY CARD
 # --------------------------------------------------
 
-def build_opportunity_card(
-    row,
-    rank
-):
+def build_opportunity_card(row, rank):
 
     company_name = safe_text(
         row.get("company_name")
@@ -144,9 +134,7 @@ def build_opportunity_card(
     )
 
     score = safe_number(
-        row.get(
-            "final_opportunity_score"
-        )
+        row.get("final_opportunity_score")
     )
 
     classification = safe_text(
@@ -156,63 +144,43 @@ def build_opportunity_card(
     )
 
     candidate_score = safe_number(
-        row.get(
-            "candidate_score"
-        )
+        row.get("candidate_score")
     )
 
     confidence = safe_number(
-        row.get(
-            "ai_confidence_score"
-        )
+        row.get("ai_confidence_score")
     )
 
     risk_score = safe_number(
-        row.get(
-            "risk_score"
-        )
+        row.get("risk_score")
     )
 
     thesis = safe_text(
-        row.get(
-            "investment_thesis"
-        )
+        row.get("investment_thesis")
     )
 
     why_now = safe_text(
-        row.get(
-            "why_now"
-        )
+        row.get("why_now")
     )
 
     bull_case = parse_list(
-        row.get(
-            "bull_case"
-        )
+        row.get("bull_case")
     )
 
     bear_case = parse_list(
-        row.get(
-            "bear_case"
-        )
+        row.get("bear_case")
     )
 
     catalysts = parse_list(
-        row.get(
-            "key_catalysts"
-        )
+        row.get("key_catalysts")
     )
 
     risks = parse_list(
-        row.get(
-            "key_risks"
-        )
+        row.get("key_risks")
     )
 
     invalidation_conditions = parse_list(
-        row.get(
-            "invalidation_conditions"
-        )
+        row.get("invalidation_conditions")
     )
 
     return f"""
@@ -292,14 +260,18 @@ def build_changes_html(changes):
         </p>
         """
 
+    if "change_importance" not in changes.columns:
+
+        return """
+        <p>
+            No structured thesis-change data
+            is available yet.
+        </p>
+        """
+
     meaningful = changes[
-        changes[
-            "change_importance"
-        ].isin(
-            [
-                "HIGH",
-                "MEDIUM",
-            ]
+        changes["change_importance"].isin(
+            ["HIGH", "MEDIUM"]
         )
     ].copy()
 
@@ -321,21 +293,15 @@ def build_changes_html(changes):
     ):
 
         company = safe_text(
-            row.get(
-                "company_name"
-            )
+            row.get("company_name")
         )
 
         importance = safe_text(
-            row.get(
-                "change_importance"
-            )
+            row.get("change_importance")
         )
 
         summary = safe_text(
-            row.get(
-                "change_summary"
-            )
+            row.get("change_summary")
         )
 
         items.append(
@@ -360,10 +326,7 @@ def build_changes_html(changes):
 # BUILD COMPLETE EMAIL
 # --------------------------------------------------
 
-def build_email_html(
-    ranking,
-    changes
-):
+def build_email_html(ranking, changes):
 
     today = datetime.now().strftime(
         "%d %B %Y"
@@ -375,9 +338,7 @@ def build_email_html(
             "final_opportunity_score",
             ascending=False
         )
-        .head(
-            TOP_OPPORTUNITIES
-        )
+        .head(TOP_OPPORTUNITIES)
     )
 
     cards = []
@@ -394,13 +355,13 @@ def build_email_html(
             )
         )
 
-    opportunity_html = "".join(
-        cards
-    )
+    opportunity_html = "".join(cards)
 
     changes_html = build_changes_html(
         changes
     )
+
+    number_of_opportunities = len(top)
 
     return f"""
     <html>
@@ -454,7 +415,8 @@ def build_email_html(
             </div>
 
             <h2>
-                Top {len(top)} Research Opportunities
+                Top {number_of_opportunities}
+                Research Opportunities
             </h2>
 
             {opportunity_html}
@@ -511,6 +473,19 @@ def send_email():
         f"Companies loaded: "
         f"{len(ranking)}"
     )
+
+    if ranking.empty:
+
+        raise ValueError(
+            "Final opportunity ranking is empty."
+        )
+
+    if "final_opportunity_score" not in ranking.columns:
+
+        raise ValueError(
+            "Column 'final_opportunity_score' "
+            "not found in ranking file."
+        )
 
     if CHANGES_FILE.exists():
 
@@ -612,6 +587,11 @@ def send_email():
             message.as_string()
         )
 
+    companies_included = min(
+        TOP_OPPORTUNITIES,
+        len(ranking)
+    )
+
     print("\n================================")
     print("Daily research email sent")
     print("================================")
@@ -623,10 +603,7 @@ def send_email():
 
     print(
         f"Companies included: "
-        f"{min(
-            TOP_OPPORTUNITIES,
-            len(ranking)
-        )}"
+        f"{companies_included}"
     )
 
 
