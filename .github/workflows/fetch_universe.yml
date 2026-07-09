@@ -1,0 +1,34 @@
+name: Fetch Nifty 500 Universe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-universe:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch Nifty 500 universe
+        run: python src/fetch_universe.py
+
+      - name: Commit generated universe file
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/nifty500_universe.csv
+          git diff --cached --quiet || git commit -m "Update Nifty 500 universe"
+          git push
