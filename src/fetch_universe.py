@@ -1,66 +1,156 @@
 from pathlib import Path
+from datetime import datetime, timezone
+import time
+
 import pandas as pd
-import requests
-from io import StringIO
+import yfinance as yf
 
 
-# Official Nifty 500 constituent CSV
-NIFTY_500_URL = (
-    "https://www.niftyindices.com/IndexConstituent/"
-    "ind_nifty500list.csv"
-)
-
-# Project paths
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_ROOT / "data"
-OUTPUT_FILE = DATA_DIR / "nifty500_universe.csv"
+
+UNIVERSE_FILE = DATA_DIR / "nifty500_universe.csv"
+OUTPUT_FILE = DATA_DIR / "market_snapshot.csv"
 
 
-def fetch_nifty500_universe():
-    """Fetch the latest Nifty 500 constituents and save them locally."""
+def safe_value(value):
+    """Return None for missing or invalid values."""
+    if value is None:
+        return None
 
-    print("Fetching latest Nifty 500 universe...")
+    try:
+        if pd.isna(value):
+            return None
+    except (TypeError, ValueError):
+        pass
 
-    headers = {
-        "User-Agent": (
-            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-            "AppleWebKit/537.36 Chrome/120.0 Safari/537.36"
+    return value
+
+
+def fetch_stock_snapshot(ticker):
+    """Fetch market data for one stock."""
+
+    try:
+        stock = yf.Ticker(ticker)
+
+        # fast_info is generally lighter than requesting full company info
+        fast_info = stock.fast_info
+
+        price = safe_value(fast_info.get("lastPrice"))
+        market_cap = safe_value(fast_info.get("marketCap"))
+        year_high = safe_value(fast_info.get("yearHigh"))
+        year_low = safe_value(fast_info.get("yearLow"))
+        previous_close = safe_value(fast_info.get("previousClose"))
+
+        return {
+            "yahoo_ticker": ticker,
+            "current_price": price,
+            "previous_close": previous_close,
+            "market_cap": market_cap,
+            "52_week_high": year_high,
+            "52_week_low": year_low,
+            "fetch_status": "success",
+            "error_message": None,
+        }
+
+    except Exception as error:
+        return {
+            "yahoo_ticker": ticker,
+            "current_price": None,
+            "previous_close": None,
+            "market_cap": None,
+            "52_week_high": None,
+            "52_week_low": None,
+            "fetch_status": "failed",
+            "error_message": str(error)[:300],
+        }
+
+
+def fetch_market_snapshot():
+    """Fetch latest market snapshot for the entire stock universe."""
+
+    print("Loading Nifty 500 universe...")
+
+    universe = pd.read_csv(UNIVERSE_FILE)
+
+    if "yahoo_ticker" not in universe.columns:
+        raise ValueError(
+            "Column 'yahoo_ticker' not found in universe file."
         )
-    }
 
-    response = requests.get(
-        NIFTY_500_URL,
-        headers=headers,
-        timeout=30
-    )
+    tickers = universe["yahoo_ticker"].dropna().unique().tolist()
 
-    response.raise_for_status()
+    print(f"Found {len(tickers)} tickers.")
+    print("Starting market-data collection...\n")
 
-    df = pd.read_csv(StringIO(response.text))
+    results = []
 
-    # Standardise column names
-    df.columns = [
-        column.strip().lower().replace(" ", "_")
-        for column in df.columns
+    for index, ticker in enumerate(tickers, start=1):
+
+        result = fetch_stock_snapshot(ticker)
+        results.append(result)
+
+        status = result["fetch_status"]
+
+        print(
+            f"[{index}/{len(tickers)}] "
+            f"{ticker}: {status}"
+        )
+
+        # Small pause to reduce pressure on the free data source
+        time.sleep(0.15)
+
+    snapshot = pd.DataFrame(results)
+
+    # Add timestamp
+    snapshot["fetched_at_utc"] = datetime.now(
+        timezone.utc
+    ).isoformat()
+
+    # Merge company metadata from universe
+    metadata_columns = [
+        column
+        for column in [
+            "company_name",
+            "industry",
+            "symbol",
+            "yahoo_ticker",
+        ]
+        if column in universe.columns
     ]
 
-    # Add Yahoo Finance compatible ticker
-    if "symbol" in df.columns:
-        df["yahoo_ticker"] = df["symbol"] + ".NS"
+    snapshot = snapshot.merge(
+        universe[metadata_columns],
+        on="yahoo_ticker",
+        how="left",
+    )
 
-    # Add metadata
-    df["active"] = True
-    df["universe"] = "NIFTY_500"
+    # Calculate distance from 52-week high
+    snapshot["pct_below_52_week_high"] = (
+        (
+            snapshot["current_price"]
+            - snapshot["52_week_high"]
+        )
+        / snapshot["52_week_high"]
+    ) * 100
 
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    snapshot.to_csv(OUTPUT_FILE, index=False)
 
-    df.to_csv(OUTPUT_FILE, index=False)
+    successful = (
+        snapshot["fetch_status"] == "success"
+    ).sum()
 
-    print(f"Success! Saved {len(df)} companies.")
-    print(f"File created at: {OUTPUT_FILE}")
-    print("\nFirst 5 companies:")
-    print(df.head())
+    failed = (
+        snapshot["fetch_status"] == "failed"
+    ).sum()
+
+    print("\n-------------------------------")
+    print("Market-data collection complete")
+    print("-------------------------------")
+    print(f"Successful: {successful}")
+    print(f"Failed: {failed}")
+    print(f"Saved to: {OUTPUT_FILE}")
 
 
 if __name__ == "__main__":
-    fetch_nifty500_universe()
+    fetch_market_snapshot()
