@@ -4,3 +4,4 @@ yfinance
 python-dotenv
 numpy
 feedparser
+openai
