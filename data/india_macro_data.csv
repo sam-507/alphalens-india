@@ -1,10 +1,10 @@
 indicator,display_name,value,unit,frequency,source_type,latest_period,previous_value,change,trend,source_name,source_url,data_status,fetched_at_utc
-rbi_repo_rate,RBI Repo Rate,,percent,policy_cycle,official_required,,,,data_pending,,,pending_source,2026-07-20T05:27:32.059688+00:00
-cpi_inflation,CPI Inflation,,percent_yoy,monthly,official_required,,,,data_pending,,,pending_source,2026-07-20T05:27:32.059688+00:00
-real_gdp_growth,Real GDP Growth,,percent_yoy,quarterly,official_required,,,,data_pending,,,pending_source,2026-07-20T05:27:32.059688+00:00
-manufacturing_pmi,Manufacturing PMI,,index,monthly,public_data_required,,,,data_pending,,,pending_source,2026-07-20T05:27:32.059688+00:00
-services_pmi,Services PMI,,index,monthly,public_data_required,,,,data_pending,,,pending_source,2026-07-20T05:27:32.059688+00:00
-iip_growth,Industrial Production Growth,,percent_yoy,monthly,official_required,,,,data_pending,,,pending_source,2026-07-20T05:27:32.059688+00:00
-bank_credit_growth,Bank Credit Growth,,percent_yoy,fortnightly,official_required,,,,data_pending,,,pending_source,2026-07-20T05:27:32.059688+00:00
-fiscal_deficit,Fiscal Deficit,,percent_of_gdp,annual,official_required,,,,data_pending,,,pending_source,2026-07-20T05:27:32.059688+00:00
-government_capex_growth,Government Capex Growth,,percent_yoy,annual,official_required,,,,data_pending,,,pending_source,2026-07-20T05:27:32.059688+00:00
+rbi_repo_rate,RBI Repo Rate,,percent,policy_cycle,official_required,,,,data_pending,,,pending_source,2026-07-22T05:03:36.062881+00:00
+cpi_inflation,CPI Inflation,,percent_yoy,monthly,official_required,,,,data_pending,,,pending_source,2026-07-22T05:03:36.062881+00:00
+real_gdp_growth,Real GDP Growth,,percent_yoy,quarterly,official_required,,,,data_pending,,,pending_source,2026-07-22T05:03:36.062881+00:00
+manufacturing_pmi,Manufacturing PMI,,index,monthly,public_data_required,,,,data_pending,,,pending_source,2026-07-22T05:03:36.062881+00:00
+services_pmi,Services PMI,,index,monthly,public_data_required,,,,data_pending,,,pending_source,2026-07-22T05:03:36.062881+00:00
+iip_growth,Industrial Production Growth,,percent_yoy,monthly,official_required,,,,data_pending,,,pending_source,2026-07-22T05:03:36.062881+00:00
+bank_credit_growth,Bank Credit Growth,,percent_yoy,fortnightly,official_required,,,,data_pending,,,pending_source,2026-07-22T05:03:36.062881+00:00
+fiscal_deficit,Fiscal Deficit,,percent_of_gdp,annual,official_required,,,,data_pending,,,pending_source,2026-07-22T05:03:36.062881+00:00
+government_capex_growth,Government Capex Growth,,percent_yoy,annual,official_required,,,,data_pending,,,pending_source,2026-07-22T05:03:36.062881+00:00
