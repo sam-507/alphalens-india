@@ -1,20 +1,18 @@
 yahoo_ticker,symbol,company_name,change_type,change_importance,change_summary,previous_rank,current_rank,rank_change,previous_score,current_score,score_change,detected_at_utc
-M&M.NS,M&M,Mahindra & Mahindra Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,5.0,,,70.27,,2026-07-29T05:10:39.396239+00:00
-MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Watchlist' to 'Strong Watchlist'.,10.0,6.0,4.0,63.47,69.33,5.859999999999999,2026-07-29T05:10:39.396239+00:00
-BLS.NS,BLS,BLS International Services Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,8.0,,,68.67,,2026-07-29T05:10:39.396239+00:00
-TATAINVEST.NS,TATAINVEST,Tata Investment Corporation Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,9.0,,,68.36,,2026-07-29T05:10:39.396239+00:00
-IIFL.NS,IIFL,IIFL Finance Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,10.0,,,66.02,,2026-07-29T05:10:39.396239+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,6.0,,,70.19,,,2026-07-29T05:10:39.396239+00:00
-BANKINDIA.NS,BANKINDIA,Bank of India Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,9.0,,,67.7,,,2026-07-29T05:10:39.396239+00:00
-JPPOWER.NS,JPPOWER,Jaiprakash Power Ventures Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,2.0,,,75.24,,,2026-07-29T05:10:39.396239+00:00
-GODFRYPHLP.NS,GODFRYPHLP,Godfrey Phillips India Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,7.0,,,69.66,,,2026-07-29T05:10:39.396239+00:00
-MAHABANK.NS,MAHABANK,Bank of Maharashtra,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 10.00 points.,5.0,3.0,2.0,70.2,70.98,0.7800000000000011,2026-07-29T05:10:39.396239+00:00
-MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,RANK_CHANGE,MEDIUM,Rank improved from 10 to 6.,10.0,6.0,4.0,63.47,69.33,5.859999999999999,2026-07-29T05:10:39.396239+00:00
-MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 5.86 points.,10.0,6.0,4.0,63.47,69.33,5.859999999999999,2026-07-29T05:10:39.396239+00:00
-MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 58.00 points.,10.0,6.0,4.0,63.47,69.33,5.859999999999999,2026-07-29T05:10:39.396239+00:00
-SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,76.15,75.61,-0.5400000000000063,2026-07-29T05:10:39.396239+00:00
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,3.0,2.0,1.0,70.89,72.52,1.6299999999999955,2026-07-29T05:10:39.396239+00:00
-MAHABANK.NS,MAHABANK,Bank of Maharashtra,THESIS_UPDATED,INFO,AI investment thesis text changed.,5.0,3.0,2.0,70.2,70.98,0.7800000000000011,2026-07-29T05:10:39.396239+00:00
-UTIAMC.NS,UTIAMC,UTI Asset Management Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,4.0,4.0,0.0,70.73,70.78,0.04999999999999716,2026-07-29T05:10:39.396239+00:00
-MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,10.0,6.0,4.0,63.47,69.33,5.859999999999999,2026-07-29T05:10:39.396239+00:00
-HEROMOTOCO.NS,HEROMOTOCO,Hero MotoCorp Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,8.0,7.0,1.0,67.94,68.81,0.8700000000000045,2026-07-29T05:10:39.396239+00:00
+SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Priority Research' to 'Strong Watchlist'.,1.0,1.0,0.0,75.61,73.53,-2.0799999999999983,2026-07-30T05:01:25.959943+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,2.0,,,72.03,,2026-07-30T05:01:25.959943+00:00
+JPPOWER.NS,JPPOWER,Jaiprakash Power Ventures Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,4.0,,,71.25,,2026-07-30T05:01:25.959943+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,RANK_CHANGE,HIGH,Rank declined from 2 to 10.,2.0,10.0,-8.0,72.52,66.42,-6.099999999999994,2026-07-30T05:01:25.959943+00:00
+IIFL.NS,IIFL,IIFL Finance Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,10.0,,,66.02,,,2026-07-30T05:01:25.959943+00:00
+UTIAMC.NS,UTIAMC,UTI Asset Management Company Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,4.0,,,70.78,,,2026-07-30T05:01:25.959943+00:00
+SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence weakened by 14.00 points.,1.0,1.0,0.0,75.61,73.53,-2.0799999999999983,2026-07-30T05:01:25.959943+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 6.10 points.,2.0,10.0,-8.0,72.52,66.42,-6.099999999999994,2026-07-30T05:01:25.959943+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 63.00 points.,2.0,10.0,-8.0,72.52,66.42,-6.099999999999994,2026-07-30T05:01:25.959943+00:00
+SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,75.61,73.53,-2.0799999999999983,2026-07-30T05:01:25.959943+00:00
+M&M.NS,M&M,Mahindra & Mahindra Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,5.0,3.0,2.0,70.27,71.57,1.2999999999999972,2026-07-30T05:01:25.959943+00:00
+MAHABANK.NS,MAHABANK,Bank of Maharashtra,THESIS_UPDATED,INFO,AI investment thesis text changed.,3.0,5.0,-2.0,70.98,70.69,-0.29000000000000625,2026-07-30T05:01:25.959943+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,6.0,6.0,0.0,69.33,69.91,0.5799999999999983,2026-07-30T05:01:25.959943+00:00
+HEROMOTOCO.NS,HEROMOTOCO,Hero MotoCorp Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,7.0,7.0,0.0,68.81,69.26,0.45000000000000284,2026-07-30T05:01:25.959943+00:00
+BLS.NS,BLS,BLS International Services Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,8.0,8.0,0.0,68.67,68.66,-0.010000000000005116,2026-07-30T05:01:25.959943+00:00
+TATAINVEST.NS,TATAINVEST,Tata Investment Corporation Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9.0,9.0,0.0,68.36,68.15,-0.20999999999999375,2026-07-30T05:01:25.959943+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2.0,10.0,-8.0,72.52,66.42,-6.099999999999994,2026-07-30T05:01:25.959943+00:00
