@@ -1,22 +1,26 @@
 yahoo_ticker,symbol,company_name,change_type,change_importance,change_summary,previous_rank,current_rank,rank_change,previous_score,current_score,score_change,detected_at_utc
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Priority Research' to 'Strong Watchlist'.,1.0,1.0,0.0,79.92,75.51,-4.409999999999997,2026-08-07T04:30:13.010572+00:00
-MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,RANK_CHANGE,HIGH,Rank improved from 10 to 2.,10.0,2.0,8.0,65.45,71.34,5.890000000000001,2026-08-07T04:30:13.010572+00:00
-SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,RANK_CHANGE,HIGH,Rank declined from 2 to 9.,2.0,9.0,-7.0,73.55,67.36,-6.189999999999998,2026-08-07T04:30:13.010572+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,10.0,,,65.28,,2026-08-07T04:30:13.010572+00:00
-UTIAMC.NS,UTIAMC,UTI Asset Management Company Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,4.0,,,69.83,,,2026-08-07T04:30:13.010572+00:00
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 4.41 points.,1.0,1.0,0.0,79.92,75.51,-4.409999999999997,2026-08-07T04:30:13.010572+00:00
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 68.00 points.,1.0,1.0,0.0,79.92,75.51,-4.409999999999997,2026-08-07T04:30:13.010572+00:00
-MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 5.89 points.,10.0,2.0,8.0,65.45,71.34,5.890000000000001,2026-08-07T04:30:13.010572+00:00
-MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 58.00 points.,10.0,2.0,8.0,65.45,71.34,5.890000000000001,2026-08-07T04:30:13.010572+00:00
-HEROMOTOCO.NS,HEROMOTOCO,Hero MotoCorp Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence improved by 12.00 points.,7.0,5.0,2.0,68.88,69.84,0.960000000000008,2026-08-07T04:30:13.010572+00:00
-SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 6.19 points.,2.0,9.0,-7.0,73.55,67.36,-6.189999999999998,2026-08-07T04:30:13.010572+00:00
-SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 63.00 points.,2.0,9.0,-7.0,73.55,67.36,-6.189999999999998,2026-08-07T04:30:13.010572+00:00
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,79.92,75.51,-4.409999999999997,2026-08-07T04:30:13.010572+00:00
-MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,10.0,2.0,8.0,65.45,71.34,5.890000000000001,2026-08-07T04:30:13.010572+00:00
-THELEELA.NS,THELEELA,Leela Palaces Hotels & Resorts Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,3.0,3.0,0.0,70.46,70.76,0.30000000000001137,2026-08-07T04:30:13.010572+00:00
-MAHABANK.NS,MAHABANK,Bank of Maharashtra,THESIS_UPDATED,INFO,AI investment thesis text changed.,5.0,4.0,1.0,69.42,69.9,0.480000000000004,2026-08-07T04:30:13.010572+00:00
-HEROMOTOCO.NS,HEROMOTOCO,Hero MotoCorp Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,7.0,5.0,2.0,68.88,69.84,0.960000000000008,2026-08-07T04:30:13.010572+00:00
-BLS.NS,BLS,BLS International Services Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,6.0,6.0,0.0,69.2,68.18,-1.019999999999996,2026-08-07T04:30:13.010572+00:00
-IIFL.NS,IIFL,IIFL Finance Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,8.0,7.0,1.0,68.14,68.12,-0.01999999999999602,2026-08-07T04:30:13.010572+00:00
-KARURVYSYA.NS,KARURVYSYA,The Karur Vysya Bank Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9.0,8.0,1.0,67.87,67.96,0.0899999999999892,2026-08-07T04:30:13.010572+00:00
-SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2.0,9.0,-7.0,73.55,67.36,-6.189999999999998,2026-08-07T04:30:13.010572+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Strong Watchlist' to 'Priority Research'.,1.0,1.0,0.0,75.51,82.29,6.780000000000001,2026-08-10T03:46:55.789134+00:00
+SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,RANK_CHANGE,HIGH,Rank improved from 9 to 2.,9.0,2.0,7.0,67.36,72.69,5.329999999999998,2026-08-10T03:46:55.789134+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,RANK_CHANGE,HIGH,Rank improved from 10 to 3.,10.0,3.0,7.0,65.28,71.91,6.6299999999999955,2026-08-10T03:46:55.789134+00:00
+GAIL.NS,GAIL,GAIL (India) Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,5.0,,,70.22,,2026-08-10T03:46:55.789134+00:00
+BAJAJ-AUTO.NS,BAJAJ-AUTO,Bajaj Auto Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,7.0,,,69.37,,2026-08-10T03:46:55.789134+00:00
+TATAINVEST.NS,TATAINVEST,Tata Investment Corporation Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,8.0,,,68.17,,2026-08-10T03:46:55.789134+00:00
+THELEELA.NS,THELEELA,Leela Palaces Hotels & Resorts Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,3.0,,,70.76,,,2026-08-10T03:46:55.789134+00:00
+HEROMOTOCO.NS,HEROMOTOCO,Hero MotoCorp Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,5.0,,,69.84,,,2026-08-10T03:46:55.789134+00:00
+IIFL.NS,IIFL,IIFL Finance Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,7.0,,,68.12,,,2026-08-10T03:46:55.789134+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 6.78 points.,1.0,1.0,0.0,75.51,82.29,6.780000000000001,2026-08-10T03:46:55.789134+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 68.00 points.,1.0,1.0,0.0,75.51,82.29,6.780000000000001,2026-08-10T03:46:55.789134+00:00
+SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 5.33 points.,9.0,2.0,7.0,67.36,72.69,5.329999999999998,2026-08-10T03:46:55.789134+00:00
+SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 68.00 points.,9.0,2.0,7.0,67.36,72.69,5.329999999999998,2026-08-10T03:46:55.789134+00:00
+SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence weakened by 15.00 points.,9.0,2.0,7.0,67.36,72.69,5.329999999999998,2026-08-10T03:46:55.789134+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 6.63 points.,10.0,3.0,7.0,65.28,71.91,6.6299999999999955,2026-08-10T03:46:55.789134+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 68.00 points.,10.0,3.0,7.0,65.28,71.91,6.6299999999999955,2026-08-10T03:46:55.789134+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence weakened by 12.00 points.,2.0,4.0,-2.0,71.34,70.22,-1.1200000000000045,2026-08-10T03:46:55.789134+00:00
+BLS.NS,BLS,BLS International Services Limited,RANK_CHANGE,MEDIUM,Rank declined from 6 to 10.,6.0,10.0,-4.0,68.18,67.58,-0.6000000000000085,2026-08-10T03:46:55.789134+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,75.51,82.29,6.780000000000001,2026-08-10T03:46:55.789134+00:00
+SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9.0,2.0,7.0,67.36,72.69,5.329999999999998,2026-08-10T03:46:55.789134+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,10.0,3.0,7.0,65.28,71.91,6.6299999999999955,2026-08-10T03:46:55.789134+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2.0,4.0,-2.0,71.34,70.22,-1.1200000000000045,2026-08-10T03:46:55.789134+00:00
+MAHABANK.NS,MAHABANK,Bank of Maharashtra,THESIS_UPDATED,INFO,AI investment thesis text changed.,4.0,6.0,-2.0,69.9,69.72,-0.18000000000000682,2026-08-10T03:46:55.789134+00:00
+KARURVYSYA.NS,KARURVYSYA,The Karur Vysya Bank Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,8.0,9.0,-1.0,67.96,67.97,0.010000000000005116,2026-08-10T03:46:55.789134+00:00
+BLS.NS,BLS,BLS International Services Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,6.0,10.0,-4.0,68.18,67.58,-0.6000000000000085,2026-08-10T03:46:55.789134+00:00
