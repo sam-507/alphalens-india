@@ -1,17 +1,23 @@
 yahoo_ticker,symbol,company_name,change_type,change_importance,change_summary,previous_rank,current_rank,rank_change,previous_score,current_score,score_change,detected_at_utc
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,2.0,,,74.47,,2026-08-11T03:38:32.866387+00:00
-NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,3.0,,,73.42,,2026-08-11T03:38:32.866387+00:00
-LUPIN.NS,LUPIN,Lupin Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,5.0,,,71.37,,2026-08-11T03:38:32.866387+00:00
-UTIAMC.NS,UTIAMC,UTI Asset Management Company Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,8.0,,,69.04,,2026-08-11T03:38:32.866387+00:00
-IOB.NS,IOB,Indian Overseas Bank,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,10.0,,,62.04,,2026-08-11T03:38:32.866387+00:00
-GAIL.NS,GAIL,GAIL (India) Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,5.0,,,70.22,,,2026-08-11T03:38:32.866387+00:00
-BLS.NS,BLS,BLS International Services Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,10.0,,,67.58,,,2026-08-11T03:38:32.866387+00:00
-TATAINVEST.NS,TATAINVEST,Tata Investment Corporation Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,8.0,,,68.17,,,2026-08-11T03:38:32.866387+00:00
-BAJAJ-AUTO.NS,BAJAJ-AUTO,Bajaj Auto Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,7.0,,,69.37,,,2026-08-11T03:38:32.866387+00:00
-SIGNATURE.NS,SIGNATURE,Signatureglobal (India) Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,2.0,,,72.69,,,2026-08-11T03:38:32.866387+00:00
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence weakened by 12.00 points.,1.0,1.0,0.0,82.29,80.82,-1.470000000000013,2026-08-11T03:38:32.866387+00:00
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,82.29,80.82,-1.470000000000013,2026-08-11T03:38:32.866387+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,3.0,4.0,-1.0,71.91,71.65,-0.2599999999999909,2026-08-11T03:38:32.866387+00:00
-MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,4.0,6.0,-2.0,70.22,70.65,0.4300000000000068,2026-08-11T03:38:32.866387+00:00
-MAHABANK.NS,MAHABANK,Bank of Maharashtra,THESIS_UPDATED,INFO,AI investment thesis text changed.,6.0,7.0,-1.0,69.72,69.47,-0.25,2026-08-11T03:38:32.866387+00:00
-KARURVYSYA.NS,KARURVYSYA,The Karur Vysya Bank Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9.0,9.0,0.0,67.97,68.04,0.07000000000000739,2026-08-11T03:38:32.866387+00:00
+ADANIPORTS.NS,ADANIPORTS,Adani Ports and Special Economic Zone Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,7.0,,,67.22,,2026-08-13T03:58:07.111420+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,RANK_CHANGE,HIGH,Rank declined from 3 to 8.,3.0,8.0,-5.0,73.42,66.41,-7.010000000000005,2026-08-13T03:58:07.111420+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,RANK_CHANGE,HIGH,Rank declined from 4 to 9.,4.0,9.0,-5.0,71.65,65.1,-6.550000000000011,2026-08-13T03:58:07.111420+00:00
+BAJAJ-AUTO.NS,BAJAJ-AUTO,Bajaj Auto Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,10.0,,,63.03,,2026-08-13T03:58:07.111420+00:00
+UTIAMC.NS,UTIAMC,UTI Asset Management Company Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,8.0,,,69.04,,,2026-08-13T03:58:07.111420+00:00
+IOB.NS,IOB,Indian Overseas Bank,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,10.0,,,62.04,,,2026-08-13T03:58:07.111420+00:00
+HINDALCO.NS,HINDALCO,Hindalco Industries Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence weakened by 12.00 points.,2.0,2.0,0.0,74.47,72.87,-1.5999999999999943,2026-08-13T03:58:07.111420+00:00
+LUPIN.NS,LUPIN,Lupin Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence weakened by 12.00 points.,5.0,3.0,2.0,71.37,70.26,-1.1099999999999994,2026-08-13T03:58:07.111420+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence weakened by 12.00 points.,6.0,4.0,2.0,70.65,69.3,-1.3500000000000085,2026-08-13T03:58:07.111420+00:00
+KARURVYSYA.NS,KARURVYSYA,The Karur Vysya Bank Limited,RANK_CHANGE,MEDIUM,Rank improved from 9 to 6.,9.0,6.0,3.0,68.04,67.71,-0.3300000000000125,2026-08-13T03:58:07.111420+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 7.01 points.,3.0,8.0,-5.0,73.42,66.41,-7.010000000000005,2026-08-13T03:58:07.111420+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 63.00 points.,3.0,8.0,-5.0,73.42,66.41,-7.010000000000005,2026-08-13T03:58:07.111420+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 6.55 points.,4.0,9.0,-5.0,71.65,65.1,-6.550000000000011,2026-08-13T03:58:07.111420+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 64.00 points.,4.0,9.0,-5.0,71.65,65.1,-6.550000000000011,2026-08-13T03:58:07.111420+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,80.82,80.19,-0.6299999999999955,2026-08-13T03:58:07.111420+00:00
+HINDALCO.NS,HINDALCO,Hindalco Industries Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2.0,2.0,0.0,74.47,72.87,-1.5999999999999943,2026-08-13T03:58:07.111420+00:00
+LUPIN.NS,LUPIN,Lupin Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,5.0,3.0,2.0,71.37,70.26,-1.1099999999999994,2026-08-13T03:58:07.111420+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,6.0,4.0,2.0,70.65,69.3,-1.3500000000000085,2026-08-13T03:58:07.111420+00:00
+MAHABANK.NS,MAHABANK,Bank of Maharashtra,THESIS_UPDATED,INFO,AI investment thesis text changed.,7.0,5.0,2.0,69.47,69.08,-0.39000000000000057,2026-08-13T03:58:07.111420+00:00
+KARURVYSYA.NS,KARURVYSYA,The Karur Vysya Bank Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9.0,6.0,3.0,68.04,67.71,-0.3300000000000125,2026-08-13T03:58:07.111420+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,3.0,8.0,-5.0,73.42,66.41,-7.010000000000005,2026-08-13T03:58:07.111420+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,4.0,9.0,-5.0,71.65,65.1,-6.550000000000011,2026-08-13T03:58:07.111420+00:00
