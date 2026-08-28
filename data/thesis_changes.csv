@@ -1,19 +1,16 @@
 yahoo_ticker,symbol,company_name,change_type,change_importance,change_summary,previous_rank,current_rank,rank_change,previous_score,current_score,score_change,detected_at_utc
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Priority Research' to 'Strong Watchlist'.,1,4,-3,78.28,70.73,-7.549999999999997,2026-08-27T12:23:05.424132+00:00
-KARURVYSYA.NS,KARURVYSYA,The Karur Vysya Bank Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Watchlist' to 'Strong Watchlist'.,10,10,0,61.62,66.97,5.350000000000001,2026-08-27T12:23:05.424132+00:00
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,RANK_CHANGE,MEDIUM,Rank declined from 1 to 4.,1,4,-3,78.28,70.73,-7.549999999999997,2026-08-27T12:23:05.424132+00:00
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 7.55 points.,1,4,-3,78.28,70.73,-7.549999999999997,2026-08-27T12:23:05.424132+00:00
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 68.00 points.,1,4,-3,78.28,70.73,-7.549999999999997,2026-08-27T12:23:05.424132+00:00
-LUPIN.NS,LUPIN,Lupin Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 10.00 points.,4,5,-1,72.2,70.5,-1.7000000000000028,2026-08-27T12:23:05.424132+00:00
-KARURVYSYA.NS,KARURVYSYA,The Karur Vysya Bank Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 5.35 points.,10,10,0,61.62,66.97,5.350000000000001,2026-08-27T12:23:05.424132+00:00
-KARURVYSYA.NS,KARURVYSYA,The Karur Vysya Bank Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 54.00 points.,10,10,0,61.62,66.97,5.350000000000001,2026-08-27T12:23:05.424132+00:00
-NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2,1,1,73.31,74.32,1.009999999999991,2026-08-27T12:23:05.424132+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,3,2,1,73.03,72.54,-0.4899999999999949,2026-08-27T12:23:05.424132+00:00
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,5,3,2,71.67,72.08,0.4099999999999966,2026-08-27T12:23:05.424132+00:00
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1,4,-3,78.28,70.73,-7.549999999999997,2026-08-27T12:23:05.424132+00:00
-LUPIN.NS,LUPIN,Lupin Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,4,5,-1,72.2,70.5,-1.7000000000000028,2026-08-27T12:23:05.424132+00:00
-HUDCO.NS,HUDCO,Housing and Urban Development Corporation Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,7,6,1,69.19,69.91,0.7199999999999989,2026-08-27T12:23:05.424132+00:00
-UTIAMC.NS,UTIAMC,UTI Asset Management Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,8,7,1,69.06,69.17,0.10999999999999943,2026-08-27T12:23:05.424132+00:00
-MAHABANK.NS,MAHABANK,Bank of Maharashtra,THESIS_UPDATED,INFO,AI investment thesis text changed.,6,8,-2,69.88,69.02,-0.8599999999999994,2026-08-27T12:23:05.424132+00:00
-MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9,9,0,68.96,68.81,-0.14999999999999147,2026-08-27T12:23:05.424132+00:00
-KARURVYSYA.NS,KARURVYSYA,The Karur Vysya Bank Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,10,10,0,61.62,66.97,5.350000000000001,2026-08-27T12:23:05.424132+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Strong Watchlist' to 'Priority Research'.,4,1,3,70.73,77.46,6.72999999999999,2026-08-28T13:34:26.394313+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,RANK_CHANGE,MEDIUM,Rank improved from 4 to 1.,4,1,3,70.73,77.46,6.72999999999999,2026-08-28T13:34:26.394313+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 6.73 points.,4,1,3,70.73,77.46,6.72999999999999,2026-08-28T13:34:26.394313+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 68.00 points.,4,1,3,70.73,77.46,6.72999999999999,2026-08-28T13:34:26.394313+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence improved by 12.00 points.,9,7,2,68.81,70.05,1.2399999999999949,2026-08-28T13:34:26.394313+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,4,1,3,70.73,77.46,6.72999999999999,2026-08-28T13:34:26.394313+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1,2,-1,74.32,74.18,-0.13999999999998636,2026-08-28T13:34:26.394313+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2,3,-1,72.54,72.14,-0.4000000000000057,2026-08-28T13:34:26.394313+00:00
+HINDALCO.NS,HINDALCO,Hindalco Industries Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,3,4,-1,72.08,71.69,-0.39000000000000057,2026-08-28T13:34:26.394313+00:00
+LUPIN.NS,LUPIN,Lupin Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,5,5,0,70.5,70.18,-0.3199999999999932,2026-08-28T13:34:26.394313+00:00
+MAHABANK.NS,MAHABANK,Bank of Maharashtra,THESIS_UPDATED,INFO,AI investment thesis text changed.,8,6,2,69.02,70.07,1.0499999999999972,2026-08-28T13:34:26.394313+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9,7,2,68.81,70.05,1.2399999999999949,2026-08-28T13:34:26.394313+00:00
+HUDCO.NS,HUDCO,Housing and Urban Development Corporation Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,6,8,-2,69.91,69.36,-0.5499999999999972,2026-08-28T13:34:26.394313+00:00
+UTIAMC.NS,UTIAMC,UTI Asset Management Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,7,9,-2,69.17,69.24,0.06999999999999318,2026-08-28T13:34:26.394313+00:00
+KARURVYSYA.NS,KARURVYSYA,The Karur Vysya Bank Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,10,10,0,66.97,67.43,0.46000000000000796,2026-08-28T13:34:26.394313+00:00
