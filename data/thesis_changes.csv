@@ -1,21 +1,25 @@
 yahoo_ticker,symbol,company_name,change_type,change_importance,change_summary,previous_rank,current_rank,rank_change,previous_score,current_score,score_change,detected_at_utc
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,RANK_CHANGE,HIGH,Rank improved from 9 to 3.,9.0,3.0,6.0,65.09,71.22,6.1299999999999955,2026-09-11T06:49:48.406103+00:00
-VEDL.NS,VEDL,Vedanta Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,4.0,,,70.88,,2026-09-11T06:49:48.406103+00:00
-NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,RANK_CHANGE,HIGH,Rank declined from 2 to 7.,2.0,7.0,-5.0,76.41,68.55,-7.859999999999999,2026-09-11T06:49:48.406103+00:00
-NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Priority Research' to 'Strong Watchlist'.,2.0,7.0,-5.0,76.41,68.55,-7.859999999999999,2026-09-11T06:49:48.406103+00:00
-OIL.NS,OIL,Oil India Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,10.0,,,64.16,,2026-09-11T06:49:48.406103+00:00
-UTIAMC.NS,UTIAMC,UTI Asset Management Company Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,5.0,,,70.05,,,2026-09-11T06:49:48.406103+00:00
-MAHABANK.NS,MAHABANK,Bank of Maharashtra,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,10.0,,,63.33,,,2026-09-11T06:49:48.406103+00:00
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 6.13 points.,9.0,3.0,6.0,65.09,71.22,6.1299999999999955,2026-09-11T06:49:48.406103+00:00
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 63.00 points.,9.0,3.0,6.0,65.09,71.22,6.1299999999999955,2026-09-11T06:49:48.406103+00:00
-NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 7.86 points.,2.0,7.0,-5.0,76.41,68.55,-7.859999999999999,2026-09-11T06:49:48.406103+00:00
-NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 68.00 points.,2.0,7.0,-5.0,76.41,68.55,-7.859999999999999,2026-09-11T06:49:48.406103+00:00
-NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence weakened by 14.00 points.,2.0,7.0,-5.0,76.41,68.55,-7.859999999999999,2026-09-11T06:49:48.406103+00:00
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,77.84,77.22,-0.6200000000000045,2026-09-11T06:49:48.406103+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,3.0,2.0,1.0,70.39,71.92,1.5300000000000011,2026-09-11T06:49:48.406103+00:00
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9.0,3.0,6.0,65.09,71.22,6.1299999999999955,2026-09-11T06:49:48.406103+00:00
-LUPIN.NS,LUPIN,Lupin Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,4.0,5.0,-1.0,70.33,70.85,0.519999999999996,2026-09-11T06:49:48.406103+00:00
-MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,6.0,6.0,0.0,69.67,69.3,-0.37000000000000455,2026-09-11T06:49:48.406103+00:00
-NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2.0,7.0,-5.0,76.41,68.55,-7.859999999999999,2026-09-11T06:49:48.406103+00:00
-SUNTV.NS,SUNTV,Sun TV Network Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,7.0,8.0,-1.0,68.65,68.27,-0.38000000000000966,2026-09-11T06:49:48.406103+00:00
-HUDCO.NS,HUDCO,Housing and Urban Development Corporation Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,8.0,9.0,-1.0,68.48,68.11,-0.37000000000000455,2026-09-11T06:49:48.406103+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,RANK_CHANGE,HIGH,Rank improved from 7 to 2.,7.0,2.0,5.0,68.55,75.28,6.730000000000004,2026-09-14T07:12:07.246093+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Strong Watchlist' to 'Priority Research'.,7.0,2.0,5.0,68.55,75.28,6.730000000000004,2026-09-14T07:12:07.246093+00:00
+OIL.NS,OIL,Oil India Limited,RANK_CHANGE,HIGH,Rank improved from 10 to 4.,10.0,4.0,6.0,64.16,71.6,7.439999999999998,2026-09-14T07:12:07.246093+00:00
+OIL.NS,OIL,Oil India Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Watchlist' to 'Strong Watchlist'.,10.0,4.0,6.0,64.16,71.6,7.439999999999998,2026-09-14T07:12:07.246093+00:00
+UTIAMC.NS,UTIAMC,UTI Asset Management Company Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,7.0,,,70.84,,2026-09-14T07:12:07.246093+00:00
+VEDL.NS,VEDL,Vedanta Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,4.0,,,70.88,,,2026-09-14T07:12:07.246093+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence weakened by 12.00 points.,1.0,1.0,0.0,77.22,75.79,-1.4299999999999926,2026-09-14T07:12:07.246093+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 6.73 points.,7.0,2.0,5.0,68.55,75.28,6.730000000000004,2026-09-14T07:12:07.246093+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 63.00 points.,7.0,2.0,5.0,68.55,75.28,6.730000000000004,2026-09-14T07:12:07.246093+00:00
+OIL.NS,OIL,Oil India Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 7.44 points.,10.0,4.0,6.0,64.16,71.6,7.439999999999998,2026-09-14T07:12:07.246093+00:00
+OIL.NS,OIL,Oil India Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 63.00 points.,10.0,4.0,6.0,64.16,71.6,7.439999999999998,2026-09-14T07:12:07.246093+00:00
+LUPIN.NS,LUPIN,Lupin Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence improved by 10.00 points.,5.0,5.0,0.0,70.85,71.36,0.5100000000000051,2026-09-14T07:12:07.246093+00:00
+HINDALCO.NS,HINDALCO,Hindalco Industries Limited,RANK_CHANGE,MEDIUM,Rank declined from 3 to 6.,3.0,6.0,-3.0,71.22,71.0,-0.21999999999999886,2026-09-14T07:12:07.246093+00:00
+HUDCO.NS,HUDCO,Housing and Urban Development Corporation Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence improved by 12.00 points.,9.0,8.0,1.0,68.11,69.89,1.7800000000000011,2026-09-14T07:12:07.246093+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,RANK_CHANGE,MEDIUM,Rank declined from 6 to 9.,6.0,9.0,-3.0,69.3,68.63,-0.6700000000000017,2026-09-14T07:12:07.246093+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,77.22,75.79,-1.4299999999999926,2026-09-14T07:12:07.246093+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,7.0,2.0,5.0,68.55,75.28,6.730000000000004,2026-09-14T07:12:07.246093+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2.0,3.0,-1.0,71.92,71.75,-0.1700000000000017,2026-09-14T07:12:07.246093+00:00
+OIL.NS,OIL,Oil India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,10.0,4.0,6.0,64.16,71.6,7.439999999999998,2026-09-14T07:12:07.246093+00:00
+LUPIN.NS,LUPIN,Lupin Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,5.0,5.0,0.0,70.85,71.36,0.5100000000000051,2026-09-14T07:12:07.246093+00:00
+HINDALCO.NS,HINDALCO,Hindalco Industries Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,3.0,6.0,-3.0,71.22,71.0,-0.21999999999999886,2026-09-14T07:12:07.246093+00:00
+HUDCO.NS,HUDCO,Housing and Urban Development Corporation Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9.0,8.0,1.0,68.11,69.89,1.7800000000000011,2026-09-14T07:12:07.246093+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,6.0,9.0,-3.0,69.3,68.63,-0.6700000000000017,2026-09-14T07:12:07.246093+00:00
+SUNTV.NS,SUNTV,Sun TV Network Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,8.0,10.0,-2.0,68.27,68.24,-0.030000000000001137,2026-09-14T07:12:07.246093+00:00
