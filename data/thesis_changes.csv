@@ -1,13 +1,19 @@
 yahoo_ticker,symbol,company_name,change_type,change_importance,change_summary,previous_rank,current_rank,rank_change,previous_score,current_score,score_change,detected_at_utc
-SAGILITY.NS,SAGILITY,Sagility Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,10.0,,,60.57,,2026-09-16T06:49:11.419478+00:00
-MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,9.0,,,68.38,,,2026-09-16T06:49:11.419478+00:00
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence improved by 15.00 points.,5.0,3.0,2.0,71.17,72.36,1.1899999999999977,2026-09-16T06:49:11.419478+00:00
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,76.17,75.02,-1.1500000000000057,2026-09-16T06:49:11.419478+00:00
-NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2.0,2.0,0.0,73.84,73.55,-0.29000000000000625,2026-09-16T06:49:11.419478+00:00
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,5.0,3.0,2.0,71.17,72.36,1.1899999999999977,2026-09-16T06:49:11.419478+00:00
-OIL.NS,OIL,Oil India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,3.0,4.0,-1.0,72.58,72.06,-0.519999999999996,2026-09-16T06:49:11.419478+00:00
-JPPOWER.NS,JPPOWER,Jaiprakash Power Ventures Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,7.0,5.0,2.0,70.19,71.26,1.0700000000000074,2026-09-16T06:49:11.419478+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,4.0,6.0,-2.0,71.59,70.93,-0.6599999999999966,2026-09-16T06:49:11.419478+00:00
-LUPIN.NS,LUPIN,Lupin Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,6.0,7.0,-1.0,70.79,70.39,-0.4000000000000057,2026-09-16T06:49:11.419478+00:00
-VEDL.NS,VEDL,Vedanta Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,8.0,8.0,0.0,69.0,69.02,0.01999999999999602,2026-09-16T06:49:11.419478+00:00
-SUNTV.NS,SUNTV,Sun TV Network Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,10.0,9.0,1.0,68.37,67.81,-0.5600000000000023,2026-09-16T06:49:11.419478+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Priority Research' to 'Strong Watchlist'.,1.0,1.0,0.0,75.02,74.6,-0.4200000000000017,2026-09-17T06:52:11.905571+00:00
+SCI.NS,SCI,The Shipping Corporation of India Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,8.0,,,63.8,,2026-09-17T06:52:11.905571+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,9.0,,,62.49,,2026-09-17T06:52:11.905571+00:00
+SUNTV.NS,SUNTV,Sun TV Network Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Strong Watchlist' to 'Watchlist'.,9.0,10.0,-1.0,67.81,62.36,-5.450000000000003,2026-09-17T06:52:11.905571+00:00
+SAGILITY.NS,SAGILITY,Sagility Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,10.0,,,60.57,,,2026-09-17T06:52:11.905571+00:00
+JPPOWER.NS,JPPOWER,Jaiprakash Power Ventures Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,5.0,,,71.26,,,2026-09-17T06:52:11.905571+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 5.73 points.,6.0,7.0,-1.0,70.93,65.2,-5.730000000000004,2026-09-17T06:52:11.905571+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 63.00 points.,6.0,7.0,-1.0,70.93,65.2,-5.730000000000004,2026-09-17T06:52:11.905571+00:00
+SUNTV.NS,SUNTV,Sun TV Network Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 5.45 points.,9.0,10.0,-1.0,67.81,62.36,-5.450000000000003,2026-09-17T06:52:11.905571+00:00
+SUNTV.NS,SUNTV,Sun TV Network Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 54.00 points.,9.0,10.0,-1.0,67.81,62.36,-5.450000000000003,2026-09-17T06:52:11.905571+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,75.02,74.6,-0.4200000000000017,2026-09-17T06:52:11.905571+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2.0,2.0,0.0,73.55,73.27,-0.28000000000000114,2026-09-17T06:52:11.905571+00:00
+HINDALCO.NS,HINDALCO,Hindalco Industries Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,3.0,3.0,0.0,72.36,72.86,0.5,2026-09-17T06:52:11.905571+00:00
+OIL.NS,OIL,Oil India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,4.0,4.0,0.0,72.06,72.31,0.25,2026-09-17T06:52:11.905571+00:00
+LUPIN.NS,LUPIN,Lupin Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,7.0,5.0,2.0,70.39,70.28,-0.10999999999999943,2026-09-17T06:52:11.905571+00:00
+VEDL.NS,VEDL,Vedanta Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,8.0,6.0,2.0,69.02,69.59,0.5700000000000074,2026-09-17T06:52:11.905571+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,6.0,7.0,-1.0,70.93,65.2,-5.730000000000004,2026-09-17T06:52:11.905571+00:00
+SUNTV.NS,SUNTV,Sun TV Network Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9.0,10.0,-1.0,67.81,62.36,-5.450000000000003,2026-09-17T06:52:11.905571+00:00
