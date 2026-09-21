@@ -1,23 +1,29 @@
 yahoo_ticker,symbol,company_name,change_type,change_importance,change_summary,previous_rank,current_rank,rank_change,previous_score,current_score,score_change,detected_at_utc
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Strong Watchlist' to 'Priority Research'.,1.0,1.0,0.0,74.6,75.22,0.6200000000000045,2026-09-18T06:43:10.916409+00:00
-SCI.NS,SCI,The Shipping Corporation of India Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Watchlist' to 'Strong Watchlist'.,8.0,7.0,1.0,63.8,69.5,5.700000000000003,2026-09-18T06:43:10.916409+00:00
-SUNTV.NS,SUNTV,Sun TV Network Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Watchlist' to 'Strong Watchlist'.,10.0,8.0,2.0,62.36,68.34,5.980000000000004,2026-09-18T06:43:10.916409+00:00
-MAHABANK.NS,MAHABANK,Bank of Maharashtra,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,9.0,,,67.43,,2026-09-18T06:43:10.916409+00:00
-VEDL.NS,VEDL,Vedanta Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,6.0,,,69.59,,,2026-09-18T06:43:10.916409+00:00
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence weakened by 15.00 points.,3.0,4.0,-1.0,72.86,71.3,-1.5600000000000023,2026-09-18T06:43:10.916409+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 5.65 points.,7.0,6.0,1.0,65.2,70.85,5.6499999999999915,2026-09-18T06:43:10.916409+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 68.00 points.,7.0,6.0,1.0,65.2,70.85,5.6499999999999915,2026-09-18T06:43:10.916409+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence weakened by 14.00 points.,7.0,6.0,1.0,65.2,70.85,5.6499999999999915,2026-09-18T06:43:10.916409+00:00
-SCI.NS,SCI,The Shipping Corporation of India Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 5.70 points.,8.0,7.0,1.0,63.8,69.5,5.700000000000003,2026-09-18T06:43:10.916409+00:00
-SCI.NS,SCI,The Shipping Corporation of India Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 58.00 points.,8.0,7.0,1.0,63.8,69.5,5.700000000000003,2026-09-18T06:43:10.916409+00:00
-SUNTV.NS,SUNTV,Sun TV Network Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 5.98 points.,10.0,8.0,2.0,62.36,68.34,5.980000000000004,2026-09-18T06:43:10.916409+00:00
-SUNTV.NS,SUNTV,Sun TV Network Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 59.00 points.,10.0,8.0,2.0,62.36,68.34,5.980000000000004,2026-09-18T06:43:10.916409+00:00
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,74.6,75.22,0.6200000000000045,2026-09-18T06:43:10.916409+00:00
-NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2.0,2.0,0.0,73.27,74.16,0.8900000000000006,2026-09-18T06:43:10.916409+00:00
-OIL.NS,OIL,Oil India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,4.0,3.0,1.0,72.31,72.23,-0.0799999999999983,2026-09-18T06:43:10.916409+00:00
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,3.0,4.0,-1.0,72.86,71.3,-1.5600000000000023,2026-09-18T06:43:10.916409+00:00
-LUPIN.NS,LUPIN,Lupin Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,5.0,5.0,0.0,70.28,70.89,0.6099999999999994,2026-09-18T06:43:10.916409+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,7.0,6.0,1.0,65.2,70.85,5.6499999999999915,2026-09-18T06:43:10.916409+00:00
-SCI.NS,SCI,The Shipping Corporation of India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,8.0,7.0,1.0,63.8,69.5,5.700000000000003,2026-09-18T06:43:10.916409+00:00
-SUNTV.NS,SUNTV,Sun TV Network Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,10.0,8.0,2.0,62.36,68.34,5.980000000000004,2026-09-18T06:43:10.916409+00:00
-MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9.0,10.0,-1.0,62.49,62.27,-0.21999999999999886,2026-09-18T06:43:10.916409+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,RANK_CHANGE,HIGH,Rank improved from 10 to 5.,10.0,5.0,5.0,62.27,69.03,6.759999999999998,2026-09-21T07:06:13.020910+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Watchlist' to 'Strong Watchlist'.,10.0,5.0,5.0,62.27,69.03,6.759999999999998,2026-09-21T07:06:13.020910+00:00
+HUDCO.NS,HUDCO,Housing and Urban Development Corporation Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,6.0,,,68.81,,2026-09-21T07:06:13.020910+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,RANK_CHANGE,HIGH,Rank declined from 2 to 8.,2.0,8.0,-6.0,74.16,68.08,-6.079999999999998,2026-09-21T07:06:13.020910+00:00
+LUPIN.NS,LUPIN,Lupin Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Strong Watchlist' to 'Watchlist'.,5.0,9.0,-4.0,70.89,63.89,-7.0,2026-09-21T07:06:13.020910+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Strong Watchlist' to 'Watchlist'.,6.0,10.0,-4.0,70.85,63.3,-7.549999999999997,2026-09-21T07:06:13.020910+00:00
+MAHABANK.NS,MAHABANK,Bank of Maharashtra,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,9.0,,,67.43,,,2026-09-21T07:06:13.020910+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence improved by 12.00 points.,1.0,1.0,0.0,75.22,75.93,0.710000000000008,2026-09-21T07:06:13.020910+00:00
+SCI.NS,SCI,The Shipping Corporation of India Limited,RANK_CHANGE,MEDIUM,Rank improved from 7 to 4.,7.0,4.0,3.0,69.5,69.16,-0.3400000000000034,2026-09-21T07:06:13.020910+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 6.76 points.,10.0,5.0,5.0,62.27,69.03,6.759999999999998,2026-09-21T07:06:13.020910+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 59.00 points.,10.0,5.0,5.0,62.27,69.03,6.759999999999998,2026-09-21T07:06:13.020910+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 6.08 points.,2.0,8.0,-6.0,74.16,68.08,-6.079999999999998,2026-09-21T07:06:13.020910+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 68.00 points.,2.0,8.0,-6.0,74.16,68.08,-6.079999999999998,2026-09-21T07:06:13.020910+00:00
+LUPIN.NS,LUPIN,Lupin Limited,RANK_CHANGE,MEDIUM,Rank declined from 5 to 9.,5.0,9.0,-4.0,70.89,63.89,-7.0,2026-09-21T07:06:13.020910+00:00
+LUPIN.NS,LUPIN,Lupin Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 7.00 points.,5.0,9.0,-4.0,70.89,63.89,-7.0,2026-09-21T07:06:13.020910+00:00
+LUPIN.NS,LUPIN,Lupin Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 69.00 points.,5.0,9.0,-4.0,70.89,63.89,-7.0,2026-09-21T07:06:13.020910+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,RANK_CHANGE,MEDIUM,Rank declined from 6 to 10.,6.0,10.0,-4.0,70.85,63.3,-7.549999999999997,2026-09-21T07:06:13.020910+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 7.55 points.,6.0,10.0,-4.0,70.85,63.3,-7.549999999999997,2026-09-21T07:06:13.020910+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 68.00 points.,6.0,10.0,-4.0,70.85,63.3,-7.549999999999997,2026-09-21T07:06:13.020910+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,75.22,75.93,0.710000000000008,2026-09-21T07:06:13.020910+00:00
+OIL.NS,OIL,Oil India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,3.0,2.0,1.0,72.23,71.85,-0.38000000000000966,2026-09-21T07:06:13.020910+00:00
+HINDALCO.NS,HINDALCO,Hindalco Industries Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,4.0,3.0,1.0,71.3,71.03,-0.269999999999996,2026-09-21T07:06:13.020910+00:00
+SCI.NS,SCI,The Shipping Corporation of India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,7.0,4.0,3.0,69.5,69.16,-0.3400000000000034,2026-09-21T07:06:13.020910+00:00
+MUTHOOTFIN.NS,MUTHOOTFIN,Muthoot Finance Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,10.0,5.0,5.0,62.27,69.03,6.759999999999998,2026-09-21T07:06:13.020910+00:00
+SUNTV.NS,SUNTV,Sun TV Network Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,8.0,7.0,1.0,68.34,68.46,0.11999999999999034,2026-09-21T07:06:13.020910+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2.0,8.0,-6.0,74.16,68.08,-6.079999999999998,2026-09-21T07:06:13.020910+00:00
+LUPIN.NS,LUPIN,Lupin Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,5.0,9.0,-4.0,70.89,63.89,-7.0,2026-09-21T07:06:13.020910+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,6.0,10.0,-4.0,70.85,63.3,-7.549999999999997,2026-09-21T07:06:13.020910+00:00
