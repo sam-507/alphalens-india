@@ -1,27 +1,19 @@
 yahoo_ticker,symbol,company_name,change_type,change_importance,change_summary,previous_rank,current_rank,rank_change,previous_score,current_score,score_change,detected_at_utc
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Strong Watchlist' to 'Priority Research'.,1.0,1.0,0.0,74.93,75.68,0.75,2026-10-02T07:38:11.725543+00:00
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Watchlist' to 'Strong Watchlist'.,9.0,5.0,4.0,64.45,71.45,7.0,2026-10-02T07:38:11.725543+00:00
-SCI.NS,SCI,The Shipping Corporation of India Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Watchlist' to 'Strong Watchlist'.,10.0,7.0,3.0,64.05,70.74,6.689999999999998,2026-10-02T07:38:11.725543+00:00
-BAJAJ-AUTO.NS,BAJAJ-AUTO,Bajaj Auto Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,9.0,,,68.94,,2026-10-02T07:38:11.725543+00:00
-VEDL.NS,VEDL,Vedanta Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Strong Watchlist' to 'Watchlist'.,7.0,10.0,-3.0,69.65,63.33,-6.320000000000007,2026-10-02T07:38:11.725543+00:00
-SAGILITY.NS,SAGILITY,Sagility Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,8.0,,,66.4,,,2026-10-02T07:38:11.725543+00:00
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,RANK_CHANGE,MEDIUM,Rank improved from 9 to 5.,9.0,5.0,4.0,64.45,71.45,7.0,2026-10-02T07:38:11.725543+00:00
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 7.00 points.,9.0,5.0,4.0,64.45,71.45,7.0,2026-10-02T07:38:11.725543+00:00
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 63.00 points.,9.0,5.0,4.0,64.45,71.45,7.0,2026-10-02T07:38:11.725543+00:00
-SCI.NS,SCI,The Shipping Corporation of India Limited,RANK_CHANGE,MEDIUM,Rank improved from 10 to 7.,10.0,7.0,3.0,64.05,70.74,6.689999999999998,2026-10-02T07:38:11.725543+00:00
-SCI.NS,SCI,The Shipping Corporation of India Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 6.69 points.,10.0,7.0,3.0,64.05,70.74,6.689999999999998,2026-10-02T07:38:11.725543+00:00
-SCI.NS,SCI,The Shipping Corporation of India Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 68.00 points.,10.0,7.0,3.0,64.05,70.74,6.689999999999998,2026-10-02T07:38:11.725543+00:00
-JPPOWER.NS,JPPOWER,Jaiprakash Power Ventures Limited,RANK_CHANGE,MEDIUM,Rank declined from 5 to 8.,5.0,8.0,-3.0,70.98,70.25,-0.730000000000004,2026-10-02T07:38:11.725543+00:00
-JPPOWER.NS,JPPOWER,Jaiprakash Power Ventures Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence weakened by 12.00 points.,5.0,8.0,-3.0,70.98,70.25,-0.730000000000004,2026-10-02T07:38:11.725543+00:00
-VEDL.NS,VEDL,Vedanta Limited,RANK_CHANGE,MEDIUM,Rank declined from 7 to 10.,7.0,10.0,-3.0,69.65,63.33,-6.320000000000007,2026-10-02T07:38:11.725543+00:00
-VEDL.NS,VEDL,Vedanta Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 6.32 points.,7.0,10.0,-3.0,69.65,63.33,-6.320000000000007,2026-10-02T07:38:11.725543+00:00
-VEDL.NS,VEDL,Vedanta Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 63.00 points.,7.0,10.0,-3.0,69.65,63.33,-6.320000000000007,2026-10-02T07:38:11.725543+00:00
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,74.93,75.68,0.75,2026-10-02T07:38:11.725543+00:00
-NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2.0,2.0,0.0,73.5,73.51,0.010000000000005116,2026-10-02T07:38:11.725543+00:00
-LUPIN.NS,LUPIN,Lupin Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,4.0,3.0,1.0,71.44,71.95,0.5100000000000051,2026-10-02T07:38:11.725543+00:00
-OIL.NS,OIL,Oil India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,3.0,4.0,-1.0,71.53,71.74,0.20999999999999375,2026-10-02T07:38:11.725543+00:00
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9.0,5.0,4.0,64.45,71.45,7.0,2026-10-02T07:38:11.725543+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,6.0,6.0,0.0,70.37,70.84,0.46999999999999886,2026-10-02T07:38:11.725543+00:00
-SCI.NS,SCI,The Shipping Corporation of India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,10.0,7.0,3.0,64.05,70.74,6.689999999999998,2026-10-02T07:38:11.725543+00:00
-JPPOWER.NS,JPPOWER,Jaiprakash Power Ventures Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,5.0,8.0,-3.0,70.98,70.25,-0.730000000000004,2026-10-02T07:38:11.725543+00:00
-VEDL.NS,VEDL,Vedanta Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,7.0,10.0,-3.0,69.65,63.33,-6.320000000000007,2026-10-02T07:38:11.725543+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Priority Research' to 'Strong Watchlist'.,1.0,1.0,0.0,75.68,74.12,-1.5600000000000023,2026-10-05T07:47:00.020930+00:00
+GAIL.NS,GAIL,GAIL (India) Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,8.0,,,68.31,,2026-10-05T07:47:00.020930+00:00
+EMMVEE.NS,EMMVEE,Emmvee Photovoltaic Power Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,9.0,,,66.0,,2026-10-05T07:47:00.020930+00:00
+SCI.NS,SCI,The Shipping Corporation of India Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Strong Watchlist' to 'Watchlist'.,7.0,10.0,-3.0,70.74,63.46,-7.279999999999994,2026-10-05T07:47:00.020930+00:00
+JPPOWER.NS,JPPOWER,Jaiprakash Power Ventures Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,8.0,,,70.25,,,2026-10-05T07:47:00.020930+00:00
+VEDL.NS,VEDL,Vedanta Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,10.0,,,63.33,,,2026-10-05T07:47:00.020930+00:00
+OIL.NS,OIL,Oil India Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence improved by 12.00 points.,4.0,3.0,1.0,71.74,73.18,1.440000000000012,2026-10-05T07:47:00.020930+00:00
+SCI.NS,SCI,The Shipping Corporation of India Limited,RANK_CHANGE,MEDIUM,Rank declined from 7 to 10.,7.0,10.0,-3.0,70.74,63.46,-7.279999999999994,2026-10-05T07:47:00.020930+00:00
+SCI.NS,SCI,The Shipping Corporation of India Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 7.28 points.,7.0,10.0,-3.0,70.74,63.46,-7.279999999999994,2026-10-05T07:47:00.020930+00:00
+SCI.NS,SCI,The Shipping Corporation of India Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 69.00 points.,7.0,10.0,-3.0,70.74,63.46,-7.279999999999994,2026-10-05T07:47:00.020930+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,75.68,74.12,-1.5600000000000023,2026-10-05T07:47:00.020930+00:00
+NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2.0,2.0,0.0,73.51,73.52,0.009999999999990905,2026-10-05T07:47:00.020930+00:00
+OIL.NS,OIL,Oil India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,4.0,3.0,1.0,71.74,73.18,1.440000000000012,2026-10-05T07:47:00.020930+00:00
+LUPIN.NS,LUPIN,Lupin Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,3.0,4.0,-1.0,71.95,72.19,0.23999999999999488,2026-10-05T07:47:00.020930+00:00
+HINDALCO.NS,HINDALCO,Hindalco Industries Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,5.0,5.0,0.0,71.45,72.15,0.7000000000000028,2026-10-05T07:47:00.020930+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,6.0,6.0,0.0,70.84,70.63,-0.21000000000000796,2026-10-05T07:47:00.020930+00:00
+BAJAJ-AUTO.NS,BAJAJ-AUTO,Bajaj Auto Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9.0,7.0,2.0,68.94,69.02,0.0799999999999983,2026-10-05T07:47:00.020930+00:00
+SCI.NS,SCI,The Shipping Corporation of India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,7.0,10.0,-3.0,70.74,63.46,-7.279999999999994,2026-10-05T07:47:00.020930+00:00
