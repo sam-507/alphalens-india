@@ -1,23 +1,23 @@
 yahoo_ticker,symbol,company_name,change_type,change_importance,change_summary,previous_rank,current_rank,rank_change,previous_score,current_score,score_change,detected_at_utc
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Priority Research' to 'Strong Watchlist'.,2.0,2.0,0.0,75.91,74.79,-1.1199999999999903,2026-11-06T08:41:25.231931+00:00
-HEG.NS,HEG,HEG Advanced Materials Ltd,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,3.0,,,70.96,,2026-11-06T08:41:25.231931+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,RANK_CHANGE,HIGH,Rank improved from 10 to 4.,10.0,4.0,6.0,64.05,70.19,6.140000000000001,2026-11-06T08:41:25.231931+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Watchlist' to 'Strong Watchlist'.,10.0,4.0,6.0,64.05,70.19,6.140000000000001,2026-11-06T08:41:25.231931+00:00
-PFIZER.NS,PFIZER,Pfizer Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,7.0,,,68.92,,2026-11-06T08:41:25.231931+00:00
-SCI.NS,SCI,The Shipping Corporation of India Limited,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Strong Watchlist' to 'Watchlist'.,6.0,10.0,-4.0,70.92,64.68,-6.239999999999995,2026-11-06T08:41:25.231931+00:00
-NATIONALUM.NS,NATIONALUM,National Aluminium Company Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,3.0,,,75.18,,,2026-11-06T08:41:25.231931+00:00
-LUPIN.NS,LUPIN,Lupin Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,5.0,,,71.29,,,2026-11-06T08:41:25.231931+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,SCORE_CHANGE,MEDIUM,Final opportunity score increased by 6.14 points.,10.0,4.0,6.0,64.05,70.19,6.140000000000001,2026-11-06T08:41:25.231931+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence increased by 63.00 points.,10.0,4.0,6.0,64.05,70.19,6.140000000000001,2026-11-06T08:41:25.231931+00:00
-OIL.NS,OIL,Oil India Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 10.00 points.,4.0,5.0,-1.0,71.3,69.88,-1.4200000000000017,2026-11-06T08:41:25.231931+00:00
-SCI.NS,SCI,The Shipping Corporation of India Limited,RANK_CHANGE,MEDIUM,Rank declined from 6 to 10.,6.0,10.0,-4.0,70.92,64.68,-6.239999999999995,2026-11-06T08:41:25.231931+00:00
-SCI.NS,SCI,The Shipping Corporation of India Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 6.24 points.,6.0,10.0,-4.0,70.92,64.68,-6.239999999999995,2026-11-06T08:41:25.231931+00:00
-SCI.NS,SCI,The Shipping Corporation of India Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 63.00 points.,6.0,10.0,-4.0,70.92,64.68,-6.239999999999995,2026-11-06T08:41:25.231931+00:00
-IOC.NS,IOC,Indian Oil Corporation Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,76.58,76.67,0.09000000000000341,2026-11-06T08:41:25.231931+00:00
-GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2.0,2.0,0.0,75.91,74.79,-1.1199999999999903,2026-11-06T08:41:25.231931+00:00
-HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,10.0,4.0,6.0,64.05,70.19,6.140000000000001,2026-11-06T08:41:25.231931+00:00
-OIL.NS,OIL,Oil India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,4.0,5.0,-1.0,71.3,69.88,-1.4200000000000017,2026-11-06T08:41:25.231931+00:00
-HINDALCO.NS,HINDALCO,Hindalco Industries Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,8.0,6.0,2.0,69.32,69.46,0.14000000000000057,2026-11-06T08:41:25.231931+00:00
-EMMVEE.NS,EMMVEE,Emmvee Photovoltaic Power Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9.0,8.0,1.0,69.04,68.76,-0.28000000000000114,2026-11-06T08:41:25.231931+00:00
-SAGILITY.NS,SAGILITY,Sagility Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,7.0,9.0,-2.0,69.42,68.61,-0.8100000000000023,2026-11-06T08:41:25.231931+00:00
-SCI.NS,SCI,The Shipping Corporation of India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,6.0,10.0,-4.0,70.92,64.68,-6.239999999999995,2026-11-06T08:41:25.231931+00:00
+SAGILITY.NS,SAGILITY,Sagility Limited,RANK_CHANGE,HIGH,Rank improved from 9 to 4.,9.0,4.0,5.0,68.61,69.36,0.75,2026-11-09T08:44:39.890471+00:00
+ONGC.NS,ONGC,Oil and Natural Gas Corporation Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,6.0,,,69.09,,2026-11-09T08:44:39.890471+00:00
+HEROMOTOCO.NS,HEROMOTOCO,Hero MotoCorp Limited,NEW_RESEARCH_CANDIDATE,HIGH,Company entered the final research ranking.,,7.0,,,68.82,,2026-11-09T08:44:39.890471+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,RANK_CHANGE,HIGH,Rank declined from 2 to 8.,2.0,8.0,-6.0,74.79,68.68,-6.109999999999999,2026-11-09T08:44:39.890471+00:00
+HEG.NS,HEG,HEG Advanced Materials Ltd,RANK_CHANGE,HIGH,Rank declined from 3 to 10.,3.0,10.0,-7.0,70.96,64.75,-6.209999999999994,2026-11-09T08:44:39.890471+00:00
+HEG.NS,HEG,HEG Advanced Materials Ltd,CLASSIFICATION_CHANGE,HIGH,Final classification changed from 'Strong Watchlist' to 'Watchlist'.,3.0,10.0,-7.0,70.96,64.75,-6.209999999999994,2026-11-09T08:44:39.890471+00:00
+HINDALCO.NS,HINDALCO,Hindalco Industries Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,6.0,,,69.46,,,2026-11-09T08:44:39.890471+00:00
+SCI.NS,SCI,The Shipping Corporation of India Limited,REMOVED_FROM_RANKING,HIGH,Company dropped out of the final research ranking.,10.0,,,64.68,,,2026-11-09T08:44:39.890471+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,CATALYST_CHANGE,MEDIUM,Catalyst evidence improved by 12.00 points.,4.0,2.0,2.0,70.19,71.26,1.0700000000000074,2026-11-09T08:44:39.890471+00:00
+EMMVEE.NS,EMMVEE,Emmvee Photovoltaic Power Limited,RANK_CHANGE,MEDIUM,Rank improved from 8 to 5.,8.0,5.0,3.0,68.76,69.1,0.3399999999999892,2026-11-09T08:44:39.890471+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 6.11 points.,2.0,8.0,-6.0,74.79,68.68,-6.109999999999999,2026-11-09T08:44:39.890471+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 63.00 points.,2.0,8.0,-6.0,74.79,68.68,-6.109999999999999,2026-11-09T08:44:39.890471+00:00
+HEG.NS,HEG,HEG Advanced Materials Ltd,SCORE_CHANGE,MEDIUM,Final opportunity score decreased by 6.21 points.,3.0,10.0,-7.0,70.96,64.75,-6.209999999999994,2026-11-09T08:44:39.890471+00:00
+HEG.NS,HEG,HEG Advanced Materials Ltd,AI_CONFIDENCE_CHANGE,MEDIUM,AI confidence decreased by 63.00 points.,3.0,10.0,-7.0,70.96,64.75,-6.209999999999994,2026-11-09T08:44:39.890471+00:00
+IOC.NS,IOC,Indian Oil Corporation Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,1.0,1.0,0.0,76.67,76.41,-0.2600000000000051,2026-11-09T08:44:39.890471+00:00
+HINDZINC.NS,HINDZINC,Hindustan Zinc Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,4.0,2.0,2.0,70.19,71.26,1.0700000000000074,2026-11-09T08:44:39.890471+00:00
+OIL.NS,OIL,Oil India Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,5.0,3.0,2.0,69.88,70.09,0.21000000000000796,2026-11-09T08:44:39.890471+00:00
+SAGILITY.NS,SAGILITY,Sagility Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,9.0,4.0,5.0,68.61,69.36,0.75,2026-11-09T08:44:39.890471+00:00
+EMMVEE.NS,EMMVEE,Emmvee Photovoltaic Power Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,8.0,5.0,3.0,68.76,69.1,0.3399999999999892,2026-11-09T08:44:39.890471+00:00
+GESHIP.NS,GESHIP,The Great Eastern Shipping Company Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,2.0,8.0,-6.0,74.79,68.68,-6.109999999999999,2026-11-09T08:44:39.890471+00:00
+PFIZER.NS,PFIZER,Pfizer Limited,THESIS_UPDATED,INFO,AI investment thesis text changed.,7.0,9.0,-2.0,68.92,68.34,-0.5799999999999983,2026-11-09T08:44:39.890471+00:00
+HEG.NS,HEG,HEG Advanced Materials Ltd,THESIS_UPDATED,INFO,AI investment thesis text changed.,3.0,10.0,-7.0,70.96,64.75,-6.209999999999994,2026-11-09T08:44:39.890471+00:00
